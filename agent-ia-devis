@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Automatisez vos devis et factures avec notre agent IA. Gagnez du temps et de l'argent.">
+  <title>Agent IA Devis + Factures</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      color: #333;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+    }
+    .header {
+      background-color: #005baa;
+      color: white;
+      text-align: center;
+      padding: 50px 0;
+    }
+    .header h1 {
+      margin: 0;
+      font-size: 3em;
+    }
+    .section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: 0 auto;
+      background-color: white;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      margin-top: 30px;
+      border-radius: 8px;
+    }
+    .button {
+      background-color: #005baa;
+      color: white;
+      padding: 15px 30px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: 1.2em;
+      display: inline-block;
+      margin-top: 20px;
+    }
+    .button:hover {
+      background-color: #004b8a;
+    }
+    .advantages ul {
+      list-style-type: none;
+      padding: 0;
+    }
+    .advantages li {
+      padding: 8px 0;
+      font-size: 1.2em;
+    }
+    .image-container {
+      text-align: center;
+      margin-top: 30px;
+    }
+    .image-container img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+    .footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #333;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>Automatisez vos devis et factures avec notre Agent IA</h1>
+    <p>Un assistant intelligent qui génère et envoie des devis et factures professionnels automatiquement</p>
+  </div>
+
+  <div class="section">
+    <h2>Pourquoi choisir notre Agent IA ?</h2>
+    <p>Notre agent IA facilite la création et l'envoi de vos devis et factures en quelques clics. Dites adieu aux erreurs manuelles et gagnez du temps !</p>
+
+    <div class="advantages">
+      <h3>Avantages principaux :</h3>
+      <ul>
+        <li>🔹 Génération automatique de devis et factures</li>
+        <li>🔹 Personnalisation facile selon vos prestations</li>
+        <li>🔹 Envoi automatique par email</li>
+        <li>🔹 Gain de temps considérable pour les freelances et PME</li>
+        <li>🔹 Facile à intégrer avec Make ou n8n</li>
+      </ul>
+    </div>
+
+    <div class="image-container">
+      <img src="https://www.example.com/monimage.jpg" alt="Exemple de devis">
+      <p>Exemple de devis généré par l'Agent IA</p>
+    </div>
+
+    <a href="https://gumroad.com/l/AgentIADevis" class="button" target="_blank">Achetez votre Pack Agent IA</a>
+  </div>
+
+  <div class="footer">
+    <p>© 2025 Agent IA - Tous droits réservés</p>
+  </div>
+
+</body>
+</html>
